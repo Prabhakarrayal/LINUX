@@ -3,7 +3,7 @@
 ## TOPICS :-
 - ### IMPORTANT DAT 2 THEORY BEST EXPLAINED:
    - CLICK HERE FOR >>>> [**WELL EXPLAINED LINUX NOTES**](https://github.com/Prabhakarrayal/LINUX/blob/main/Linux_Notes_From_Networking.md)
-   - CLICK HERR FOR >>>> [**LINUX NOTES FROM NETWORKING ONWARDS**]()
+   - CLICK HERR FOR >>>> [**LINUX NOTES FROM NETWORKING ONWARDS**](https://github.com/Prabhakarrayal/LINUX/blob/main/Linux_Notes_Till_Networking.md)
 
 - ### DAY 2 TASKS THAT ARE FREQUENTLY USED IN COMPANIES:-
     - CLICK HERE FOR >>>> [**TROUBLESHOOTING SSH-HOST-KEY-CHANGED ISSUE**](https://github.com/Prabhakarrayal/SSH-Host-Key-Changed---Troubleshooting-Guide/blob/main/SSH_Host_Key_Changed_After_OS_Reinstallation.md)
